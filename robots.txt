@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://s1trock.github.io/sitemap.xml
+Sitemap: https://s1trock.github.io/Luma/sitemap.xml
